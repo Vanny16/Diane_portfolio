@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Precious Diane Fallorina — computer science student, graphic designer and web development enthusiast.">
+  <meta name="theme-color" content="#fff2f8">
+  <title>Precious Diane Fallorina | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Reusable SVG icons; no icon library or CDN needed. -->
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 6h4l2-3h4l2 3h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" fill="currentColor"/><circle cx="12" cy="13" r="4" fill="#ffd5e7"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0 0 20h2a2.5 2.5 0 0 0 1.8-4.2 1.3 1.3 0 0 1 1-2.2h2.1c2 0 3.1-1.5 3.1-3.6A10 10 0 0 0 12 2Z" fill="currentColor"/><g fill="#ffd5e7"><circle cx="7" cy="10" r="1.6"/><circle cx="10" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="18" cy="10" r="1.6"/></g></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="9" r="2" fill="currentColor"/><path d="m4 18 6-6 3 3 3-4 5 7" fill="currentColor"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="currentColor" d="M4 2h16l-1.5 17L12 22l-6.5-3L4 2Z"/><path fill="none" stroke="#812047" stroke-width="2" d="M8 7h8l-.5 3H9l.4 5 2.6 1 2.6-1 .3-2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path fill="currentColor" d="m15 2 7 7-3 3-7-7Zm-4 4 7 7-4 7-11 2 2-11Z"/><path stroke="#812047" stroke-width="2" d="m4 20 6-6"/><circle cx="11" cy="13" r="2" fill="#812047"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path fill="currentColor" d="M5 2h9l5 5v15H5z"/><path fill="none" stroke="#812047" stroke-width="1.8" d="M14 2v6h5M8 13h8M8 16h8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" fill="currentColor"/><path d="m3 6 9 7 9-7" fill="none" stroke="#ffe5f1" stroke-width="1.7"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M14 22v-9h3l.5-4H14V7c0-1 .5-2 2-2h2V2.2C17 2 16 2 15 2c-3 0-5 2-5 5v2H7v4h3v9z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="3" width="12" height="15" rx="2"/><path d="M5 7H4v14h11v-1"/></g></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 3h8v8m0-8-11 11M10 5H4v15h15v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home"><span class="brand-mark">P</span><span>Precious Diane Fallorina</span></a>
+      <button type="button" class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+      <nav id="navigation" class="navigation" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" aria-current="location">Home</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow hero-tag"><span class="status-dot"></span> Creative Design &amp; Web Development</p>
+          <h1>Precious Diane<br><span class="gradient-text">Fallorina</span></h1>
+          <p class="hero-description">Welcome to my portfolio! I am a Computer Science student who enjoys creating pubmats, posters, and infographics, while building modern websites with HTML and CSS.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#work">Explore My Projects <span aria-hidden="true">↓</span></a><a class="btn btn-white" href="#contact">Get in Touch</a></div>
+        </div>
+        <div class="profile-shell">
+          <div class="profile-card">
+            <div class="profile-toolbar">
+              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <label class="upload-button profile-upload" for="profile-input"><svg class="icon"><use href="#i-camera"/></svg> Change Photo</label>
+              <input class="visually-hidden image-input" type="file" id="profile-input" accept="image/png,image/jpeg,image/webp,image/gif" data-image-key="profile" aria-label="Change profile photo">
+            </div>
+            <div class="avatar-frame"><img id="profile-image" src="assets/avatar.webp" alt="Illustration of a student using a laptop"></div>
+            <div class="profile-caption"><span class="profile-icon"><svg class="icon"><use href="#i-palette"/></svg></span><div><p>Precious Diane Fallorina</p><strong>CS Student &amp; Graphic Designer</strong></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="work-section section">
+      <div class="container">
+        <p class="eyebrow">Selected Works</p>
+        <h2>My Projects</h2>
+        <p class="section-intro">Explore my actual creative works and editing projects—or click <strong>Replace Image</strong><br class="desktop-break"> on any card to preview your own PNG/JPG files live.</p>
+        <div class="project-grid">
+          <article class="project-card" data-project="pubmat">
+            <div class="project-media">
+              <div class="project-placeholder">Pubmat Design (4828.png)</div><img class="project-image" alt="Pubmat Design" hidden>
+              <label class="upload-button project-upload" for="pubmat-input"><svg class="icon"><use href="#i-image"/></svg> Replace Image</label><input class="visually-hidden image-input" type="file" id="pubmat-input" accept="image/png,image/jpeg,image/webp,image/gif" data-image-key="pubmat" aria-label="Replace pubmat image">
+              <button type="button" class="zoom-button"><svg class="icon"><use href="#i-zoom"/></svg> Click to Zoom</button>
+            </div>
+            <div class="project-body"><span class="category">Graphic Design</span><h3>Pubmat Design</h3><p>A cheerful "GOOD LUCK" publication visual featuring textured paper and a creative, encouraging layout.</p></div>
+          </article>
+          <article class="project-card" data-project="poster">
+            <div class="project-media">
+              <div class="project-placeholder">National Women's Month Poster</div><img class="project-image" alt="National Women's Month poster" hidden>
+              <label class="upload-button project-upload" for="poster-input"><svg class="icon"><use href="#i-image"/></svg> Replace Image</label><input class="visually-hidden image-input" type="file" id="poster-input" accept="image/png,image/jpeg,image/webp,image/gif" data-image-key="poster" aria-label="Replace poster image">
+              <button type="button" class="zoom-button"><svg class="icon"><use href="#i-zoom"/></svg> Click to Zoom</button>
+            </div>
+            <div class="project-body"><span class="category category-peach">Creative Design</span><h3>Poster Design</h3><p>A National Women's Month poster celebrating women's achievements, empowerment, and creativity.</p></div>
+          </article>
+          <article class="project-card" data-project="infographic">
+            <div class="project-media">
+              <div class="project-placeholder">Infographic Design (4830.png)</div><img class="project-image" alt="Macromolecules in Daily Life infographic" hidden>
+              <label class="upload-button project-upload" for="infographic-input"><svg class="icon"><use href="#i-image"/></svg> Replace Image</label><input class="visually-hidden image-input" type="file" id="infographic-input" accept="image/png,image/jpeg,image/webp,image/gif" data-image-key="infographic" aria-label="Replace infographic image">
+              <button type="button" class="zoom-button"><svg class="icon"><use href="#i-zoom"/></svg> Click to Zoom</button>
+            </div>
+            <div class="project-body"><span class="category category-rose">Information Design</span><h3>Infographic Design</h3><p>An educational infographic titled "MACROMOLECULES IN DAILY LIFE" presenting scientific concepts in an accessible visual format.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section section">
+      <div class="container about-grid">
+        <article class="about-card">
+          <p class="eyebrow">Get to Know Me</p><h2>About Me</h2>
+          <p>Hi! My name is <strong>Precious Diane Fallorina.</strong> I am a Computer Science student who enjoys being creative and learning new things.</p>
+          <p>I love editing and crafting pubmats, posters, and infographics, and I am expanding my skills in front-end web development using HTML and CSS. This portfolio is a space to share my interests, skills, and creative works.</p>
+          <div class="stats"><div><strong>CS</strong><span>Degree Track</span></div><div><strong>3+</strong><span>Featured Designs</span></div><div><strong class="gradient-text">HTML/CSS</strong><span>Web Focus</span></div></div>
+        </article>
+        <article class="skills-card">
+          <p class="eyebrow">Capabilities</p><h2>My Skills &amp; Interests</h2>
+          <p>Tools, languages, and creative disciplines I use for academic and visual projects:</p>
+          <div class="skills-list">
+            <span class="skill"><svg class="icon"><use href="#i-code"/></svg>HTML</span>
+            <span class="skill"><svg class="icon"><use href="#i-code"/></svg>CSS</span>
+            <span class="skill"><svg class="icon"><use href="#i-pen"/></svg>Graphic Design</span>
+            <span class="skill"><svg class="icon"><use href="#i-file"/></svg>Microsoft Word</span>
+            <span class="skill"><svg class="icon"><use href="#i-file"/></svg>Microsoft Excel</span>
+            <span class="skill"><svg class="icon"><use href="#i-file"/></svg>PowerPoint</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="contact-panel">
+          <p class="eyebrow contact-tag">Let's Connect</p><h2>Get in Touch</h2>
+          <p class="contact-intro">Thank you for visiting my personal portfolio! Feel free to reach out<br class="desktop-break"> for collaborations, creative projects, or feedback.</p>
+          <div class="contact-grid">
+            <article class="contact-card">
+              <div class="contact-info"><span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span><div class="contact-text"><p>Email Address</p><strong id="email-display"></strong></div></div>
+              <div class="contact-actions"><a class="btn btn-primary" id="send-email" href="#contact">Send Email</a><button type="button" class="btn btn-soft" id="copy-email"><svg class="icon"><use href="#i-copy"/></svg> Copy Email</button></div>
+            </article>
+            <article class="contact-card">
+              <div class="contact-info"><span class="contact-icon facebook-icon"><svg class="icon"><use href="#i-facebook"/></svg></span><div class="contact-text"><p>Facebook</p><strong>Precious Diane Fallorina</strong></div></div>
+              <div class="contact-actions"><a class="btn btn-soft facebook-link" id="facebook-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Connect on Facebook <svg class="icon"><use href="#i-external"/></svg></a></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-wrap"><p>© 2026 Precious Diane Fallorina. All rights reserved.</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+
+  <!-- Native dialog supports Escape and keyboard focus management. -->
+  <dialog id="image-dialog" class="image-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h3 id="dialog-title">Project Preview</h3><button type="button" class="close-dialog" aria-label="Close image preview">×</button></div>
+    <div class="dialog-content"><img id="dialog-image" alt="" hidden><div id="dialog-placeholder" hidden></div></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
