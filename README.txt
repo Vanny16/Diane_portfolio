@@ -1,9 +1,18 @@
-PRECIOUS DIANE FALLORINA — PORTFOLIO
+PRECIOUS DIANE FALLORINA — ANIMATED PORTFOLIO
 
-1. Extract the ZIP.
-2. Open index.html in Chrome, Edge, Firefox or Safari.
-3. Change contact details in script.js (email is inferred, Facebook currently opens a name search).
-4. Change Photo and Replace Image preview files locally and save them in the current browser when IndexedDB is available. They do not publish the images to other visitors. To publish permanently, place the actual files in assets/ and set the image src attributes in index.html, remove hidden from the project images, and add hidden to their placeholders.
-5. The default profile artwork is cropped from the supplied design screenshot. Project descriptions were completed from the visible text.
+Open index.html in your browser, or use VS Code Live Server.
+No framework, CDN, or installation required.
 
-No frameworks, package installs, or external libraries are required. For consistent browser storage behavior use a local web server (e.g. VS Code Live Server or python -m http.server 8000).
+Files: index.html, style.css, script.js, assets/avatar.webp.
+Animations: CSS section 09 and JavaScript section 07.
+Scroll reveal, staggered entrances, profile floating, gradient animation,
+hover effects, image preview animation and reduced-motion support.
+
+For GitHub Pages, upload index.html, style.css, script.js and the assets folder
+at the root of the published site. Replace your existing files together.
+
+Verify the email and update the Facebook URL in CONTACT in script.js.
+The three original project artworks were not supplied. The existing pink
+placeholders and browser-local image replacement features are unchanged.
+To publish artwork for all visitors, add the actual files to assets and set
+image src in index.html (remove hidden on the image, hide the placeholder).

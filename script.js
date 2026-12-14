@@ -203,3 +203,59 @@ $('#copy-email').addEventListener('click', async () => {
     else window.prompt('Copy this email address:', CONTACT.email);
   }
 });
+
+// 07 — Scroll-triggered entrance animations, with staggered cards.
+// Content is never hidden unless IntersectionObserver is available.
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+let revealObserver;
+function initReveals() {
+  if (revealObserver) revealObserver.disconnect();
+  document.documentElement.classList.remove('motion-ready');
+  $$('.reveal-pending').forEach(el => el.classList.remove('reveal-pending'));
+  if (motionPreference.matches || !('IntersectionObserver' in window)) return;
+  const groups = [
+    '#work > .container > .eyebrow, #work h2, #work .section-intro',
+    '.project-card', '.about-card, .skills-card', '.skill',
+    '.contact-panel > .eyebrow, .contact-panel > h2, .contact-intro',
+    '.contact-card'
+  ];
+  revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.remove('reveal-pending');
+      entry.target.classList.add('reveal-visible');
+      revealObserver.unobserve(entry.target);
+    });
+  }, { threshold: 0.08 });
+  groups.forEach(selector => {
+    $$(selector).forEach((element, index) => {
+      if (element.classList.contains('reveal-visible')) return;
+      element.style.setProperty('--reveal-delay', `${Math.min(index * 85, 255)}ms`);
+      element.classList.add('reveal-pending');
+      revealObserver.observe(element);
+    });
+  });
+  document.documentElement.classList.add('motion-ready');
+}
+initReveals();
+motionPreference.addEventListener?.('change', initReveals);
+
+// Keyboard navigation must never land on invisible content.
+document.addEventListener('focusin', event => {
+  let element = event.target.closest('.reveal-pending');
+  while (element) {
+    element.classList.remove('reveal-pending');
+    element.classList.add('reveal-visible');
+    revealObserver?.unobserve(element);
+    element = element.parentElement?.closest('.reveal-pending');
+  }
+});
+
+// Fade in newly selected or restored artwork, including the profile photo.
+$$('.project-image, #profile-image').forEach(image => {
+  image.addEventListener('load', () => {
+    image.classList.remove('image-refreshed');
+    void image.offsetWidth;
+    image.classList.add('image-refreshed');
+  });
+});
